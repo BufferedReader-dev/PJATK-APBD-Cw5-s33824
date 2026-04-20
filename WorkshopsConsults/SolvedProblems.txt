@@ -1,0 +1,4 @@
+When i tried to run test application provided by teacher there was a problem with certificate. I wrote
+"dotnet dev-certs https --trust" in PowerShell. The problem of not having dotnet sdk appeared, i installed
+it on the website provided by the error popped-up after writing the "dotnet dev-certs https --trust"
+command.
